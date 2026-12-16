@@ -106,9 +106,9 @@
 - 言葉にカーソルを当てると説明が出る、書いている途中で候補が出る
 - エディタ右上の ▶ で、横のパネルでゲームが動く（保存すると始め直す）
 
-👉 **[をこと for VS Code 0.1.1 をダウンロード](https://github.com/RayOguma/Tsunagi/releases/tag/vscode-v0.1.1)**
+👉 **[をこと for VS Code 0.1.2 をダウンロード](https://github.com/RayOguma/Tsunagi/releases/tag/vscode-v0.1.2)**
 
-1. 上のページの「Assets」の中の `wokoto-vscode-0.1.1.vsix` をダウンロードします（つなぎ のインストーラーとは別のページです）。
+1. 上のページの「Assets」の中の `wokoto-vscode-0.1.2.vsix` をダウンロードします（つなぎ のインストーラーとは別のページです）。
 2. VS Code で、拡張機能の画面を開きます（左の四角いアイコンか、<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>）。
 3. 拡張機能の画面の上にある「…」を押して、「**VSIX からのインストール…**」（英語の画面では「**Install from VSIX...**」）を選び、ダウンロードしたファイルを選びます。
 4. `.wokoto` のファイルを開くと、色が付きます。
